@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.texts {
+    padding: 10px;
+}
+
+body {
+    background-color: rgb(152, 119, 77);
+}
+
+/* نواربالا */
+a {
+    list-style: none;
+}
+
+header a:hover {
+    box-shadow: 0 0 20px rgb(95, 77, 41);
+    padding: 10px;
+    border-radius: 20px;
+    /* color: rgb(46, 39, 14); */
+    /* background-color: blanchedalmond; */
+    transition: 1s;
+    box-shadow: 0 0 15px blanchedalmond;
+
+}
+
+header {
+    display: flex;
+    background-color: rgb(103, 81, 52);
+    justify-content: space-between;
+
+    padding: 0 60px;
+    right: 0;
+    top: p;
+    left: 0;
+    position: fixed;
+    border-radius: 0 0 40% 40%;
+}
+
+header div {
+    display: flex;
+
+}
+
+header img {
+    width: 80px;
+    height: 80px;
+}
+
+header p {
+    padding: 30px 0;
+    color: blanchedalmond;
+    font-size: 20px;
+    font-style: unset;
+}
+
+header a {
+    color: blanchedalmond;
+    text-decoration: none;
+    padding: 30px;
+    border-radius: 50px;
+
+}
+
+header li {
+    list-style: none;
+    padding: 35px 0;
+}
+
+#text button {
+    padding: 10px;
+    background-color: rgb(163, 116, 112);
+    color: azure;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* لاگین */
+
+form {
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+}
+
+section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 150px;
+}
+
+.login-box {
+
+    width: 500px;
+    height: 500px;
+    border-radius: 50px;
+    box-shadow: 0 0 2px;
+    background-color: blanchedalmond;
+    box-shadow: 0 0 30px rgb(51, 34, 34);
+
+}
+
+h1,
+p {
+    text-align: center;
+    color: rgb(85, 70, 47);
+}
+
+input {
+    border-radius: 40px;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border: none;
+    outline: none;
+    margin: 10px;
+    width: 390px;
+}
+
+input:hover {
+    background-color: azure;
+    color: black;
+    box-shadow: 0 0 2px gray;
+
+}
+
+button {
+    background-color: rgb(85, 70, 47);
+    color: aliceblue;
+    border: none;
+    padding: 10px 40px;
+    border-radius: 50px;
+    margin: 10px;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.b {
+    width: 170px;
+}
